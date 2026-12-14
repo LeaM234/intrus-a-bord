@@ -1,0 +1,110 @@
+body {
+    color: rgb(213, 212, 212);
+    font-family: "Tomorrow", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.arriere-plan {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../assets/img/couloir.jpeg);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.texte {
+    background-color: rgba(0, 0, 0, 0.575);
+    text-align: center;
+    padding: 2vw 8vw;
+    width: 20vw;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 3vw;
+    border-radius: 8px;
+    border: 4px solid rgb(57, 163, 239);
+}
+
+.ligne {
+    position: absolute;
+    height: 8px;
+    background-color: red;
+    box-shadow: 0 0 12px red, 0 0 25px red;
+    z-index: 0;
+}
+
+.lh1 { top: 23vw; left: 0; width: 90vw; }
+.lh2 { top: 30vw; right: 0; width: 90vw; }
+
+.lv {
+    position: absolute;
+    width: 8px;
+    background-color: red;
+    box-shadow: 0 0 12px red, 0 0 25px red;
+    z-index: 0;
+}
+
+.lv1 {top: 30vw; left: 10vw; height: 15vw}
+.lv2 {top: 36vw; left: 25vw; height: 15vw}
+.lv3 {top: 30vw; left: 40vw; height: 15vw}
+.lv4 {top: 36vw; left: 55vw; height: 15vw}
+
+.ligne-touche {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgb(112, 1, 1);
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+}
+
+.boite {
+    background-color: rgba(0, 0, 0, 0.575);
+    text-align: center;
+    padding: 2vw 8vw;
+    width: 20vw;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15vw;
+    border-radius: 8px;
+    border: 4px solid rgb(239, 57, 57);
+}
+
+.ligne:hover ~ .ligne-touche,
+.lv:hover ~ .ligne-touche,
+.ligne-touche:hover {
+    display: block;
+}
+
+.reset {
+    display: inline-block;
+    background-color: rgb(40, 0, 0);
+    color: white;
+    padding: 12px 24px;
+    margin-top: 20px;
+    text-decoration: none;
+    border: 4px solid rgb(239, 57, 57);
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.sortie {
+    position: absolute;
+    top: 40vw;
+    left: 68vw;
+    text-decoration: none;
+    color: black;
+    background-color: rgb(57, 163, 239);
+    padding: 1vw;
+    border-radius: 8px;
+    border: 2px solid black;
+}
